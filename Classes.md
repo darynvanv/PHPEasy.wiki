@@ -1,0 +1,1 @@
+Classes allow for a way to standardize functions with exact info.
