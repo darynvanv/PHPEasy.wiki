@@ -1,6 +1,6 @@
 Welcome to the PHPEasy wiki!
 
-##Contents
+## Contents
 1. [Classes](classes)
     - [Connection](c_connection)
 2. [Functions](functions)
