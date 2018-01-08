@@ -5,7 +5,7 @@ Welcome to the PHPEasy wiki!
     - [Connection](c_connection)
 2. [Functions](functions)
     - [Database](db_functions)
-        - [`Ins($Conn, $Table, $Columns = array(), $Data = array(), $CompCallback = null, $CompParam = null, $FailCallback = null, $FailParam = null)`](db_insert)
-        - [`Del($Conn, $Table, $Where = array(), $CompCallback = null, $CompParam = null, $FailCallback = null, $FailParam = null)`](db_delete)
-        - [`Get($Conn, $Table, $Columns = array(), $Where = array(), $CompCallback = null, $CompParam = null, $FailCallback = null, $FailParam = null)`](db_get)
-        - [`Upd($Conn, $Table, $Columns = array(), $Data = array(), $Where = array(), $CompCallback = null, $CompParam = null, $FailCallback = null, $FailParam = null)`](db_update)
+        - [Ins( )](db_insert]
+        - [Del( )](db_insert]
+        - [Get( )](db_insert]
+        - [upd( )](db_insert]
