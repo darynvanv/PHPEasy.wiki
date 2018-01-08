@@ -16,7 +16,7 @@ Function Name
 ```php
 $Conn
 ```
-`Connection:` Class of the [Connection](c_connection)
+`Connection:` Class of the [Connection](Connection)
 
 ***
 
