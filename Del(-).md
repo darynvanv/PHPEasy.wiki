@@ -31,7 +31,8 @@ $Table
 $Where
 ```
 `String Array:` Each WHERE as a string separated by commas with values
-E.g : ```php
+E.g : 
+```php
 "`id` = '1'"
 ```
 
