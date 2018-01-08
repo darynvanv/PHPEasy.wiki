@@ -2,7 +2,7 @@ Welcome to the PHPEasy wiki!
 
 ## Contents
 1. [Classes](classes)
-    - [Connection](c_connection)
+    - [Connection](Connection)
 2. [Functions](functions)
     - [Database](db_functions)
         - [Ins( )](db_insert)
