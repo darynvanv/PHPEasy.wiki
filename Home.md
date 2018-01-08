@@ -5,7 +5,7 @@ Welcome to the PHPEasy wiki!
     - [Connection](c_connection)
 2. [Functions](functions)
     - [Database](db_functions)
-        - [Ins( )](db_insert]
-        - [Del( )](db_insert]
-        - [Get( )](db_insert]
-        - [upd( )](db_insert]
+        - [Ins( )](db_insert)
+        - [Del( )](db_delete)
+        - [Get( )](db_get)
+        - [upd( )](db_update)
