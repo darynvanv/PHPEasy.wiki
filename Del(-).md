@@ -33,7 +33,7 @@ $Where
 `String Array:` Each WHERE as a string separated by commas with values
 E.g : 
 ```php
-"`id` = '1'"
+array("`name` = 'Kyle'", "`email` = 'kyle@g.co'");
 ```
 
 ***
